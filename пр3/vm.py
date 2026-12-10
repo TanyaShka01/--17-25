@@ -26,7 +26,6 @@ class VM:
             i = self._load_instruction(binary, i, opcode)
 
     def _load_instruction(self, binary: bytes, i: int, opcode: int) -> int:
-        """Декодирует одну инструкцию и возвращает смещение следующей."""
         size, fields = FORMATS[opcode]
         if i + size > len(binary):
             return len(binary)

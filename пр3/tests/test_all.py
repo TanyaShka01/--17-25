@@ -5,8 +5,8 @@ import os
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
 
-from src.assembler import Assembler  # noqa: E402
-from src.interpreter import VM  # noqa: E402
+from src.assembler import Assembler
+from src.interpreter import VM
 
 VECTOR_A = [1, 4, 7, 2, 5, 9, 0, 8, 3]
 VECTOR_B = [9, 3, 6, 2, 1, 7, 5, 0, 4]
