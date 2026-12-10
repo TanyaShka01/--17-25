@@ -1,1 +1,0 @@
-Note: This repository contains a minimal educational pipeline. The IR is represented as tuples of strings. VM supports SET (initialize vector) and MIN (element-wise min of two source vectors). PRINT outputs the current vector content. The code is intentionally compact for clarity and learning.
